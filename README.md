@@ -1,0 +1,4 @@
+- 👋 Hello there, I’m Martin
+- 👀 I’m interested in **data analysis** and **front-end web development**
+- 🌱 I’m currently learning **Duckyscript for Flipper Zero**
+- 📫 You can reach me on **hello@martinsimecek.cz**
